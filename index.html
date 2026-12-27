@@ -30,7 +30,8 @@
     <div class="bg-depth-blobs"></div>
     <div class="bg-depth-dots"></div>
   </div>
-  <div class="bg-depth-glyphs" aria-hidden="true">
+  <div class="bg-depth-glyphs-wrap" aria-hidden="true">
+  <div class="bg-depth-glyphs">
     <span style="--x:6%;  --y:1%;  --r:-7deg;">∑</span>
     <span style="--x:78%; --y:4%;  --r:4deg;">∂</span>
     <span style="--x:42%; --y:9%;  --r:2deg;">{ }</span>
@@ -52,6 +53,7 @@
     <span style="--x:40%; --y:88%; --r:6deg;">∂</span>
     <span style="--x:86%; --y:92%; --r:-4deg;">ε</span>
     <span style="--x:22%; --y:96%; --r:5deg;">δ</span>
+  </div>
   </div>
 
   <header class="nav">
@@ -133,7 +135,7 @@
             the Ph.D.
           </p>
           <p class="announce-links">
-            <a href="https://www.linkedin.com/in/trenton-eugene-obannon/" target="_blank" rel="noopener">Full announcement on LinkedIn ↗</a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:share:7538015560194797568/" target="_blank" rel="noopener">Full announcement on LinkedIn ↗</a>
           </p>
         </div>
       </div>
@@ -265,6 +267,36 @@
               <div class="sample-downloads">
                 <a href="docs/coding-samples/mit-challenge-writeup.pdf" target="_blank" rel="noopener">📄 Writeup</a>
                 <a href="https://github.com/Toba4366/MIT-Coding-Challenge" target="_blank" rel="noopener">↗ Code repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="sample-piece reveal" data-num="3" style="--rot: -0.8deg;">
+            <span class="sample-numeral" aria-hidden="true">03</span>
+            <div class="sample-frame">
+              <img src="docs/media/ihg-sample-round.gif" alt="A simulated Hunger Games round: tributes moving around the arena ring" loading="lazy" />
+            </div>
+            <div class="sample-body">
+              <span class="sample-eyebrow">Independent research · in progress · 2026 —</span>
+              <h3>Infinite Hunger Games: Multi-Agent Survival RL</h3>
+              <p>
+                A from-scratch research platform: an object-oriented
+                arena simulator, a full game-makers' dashboard
+                (Dear PyGui), and a training toolkit for neural
+                "tribute" policies — 50 perception inputs → 16
+                actions — trained with PPO and progressive
+                neuroevolution. The live question is <em>reward
+                engineering under competing objectives</em>: tributes
+                optimize survival, game-makers optimize spectacle,
+                and one reward function can't honestly serve both.
+                Every experiment is logged, tested, and reproducible.
+              </p>
+              <ul class="sample-stats">
+                <li><strong>56</strong> tests · ruff-clean</li>
+                <li><strong>200-game</strong> baseline dataset</li>
+              </ul>
+              <div class="sample-downloads">
+                <a href="https://github.com/Toba4366/infinite-hunger-games" target="_blank" rel="noopener">↗ GitHub repo (in progress)</a>
               </div>
             </div>
           </article>
@@ -547,6 +579,10 @@
       </div>
 
       <ol class="timeline">
+        <li class="reveal">
+          <span class="t-when">June 2027 →</span>
+          <span class="t-what"><strong>NCAA — Research</strong> · Postgraduate Intern, 39th PGIP cohort — the first ever in NCAA Research. Student-athlete research at the national office in Indianapolis.</span>
+        </li>
         <li class="reveal">
           <span class="t-when">2025 — present</span>
           <span class="t-what"><strong>WavelengthOS</strong> · Lead AI Systems Engineer & Founding VP of AI — built RAG pipelines, Azure OpenAI infrastructure, and enterprise AI guardrails from the ground up.</span>

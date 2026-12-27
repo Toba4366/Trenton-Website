@@ -2272,7 +2272,7 @@ body.game-open { overflow: hidden; }
 }
 
 /* ===== NCAA announcement (added Dec 2026) ===== */
-.announce { padding-top: 0; }
+.announce { padding-top: clamp(2.5rem, 5vw, 4rem); padding-bottom: clamp(2rem, 4vw, 3rem); }
 .announce-card {
   display: grid;
   grid-template-columns: minmax(200px, 290px) 1fr;
@@ -2323,4 +2323,21 @@ body.game-open { overflow: hidden; }
 @media (max-width: 760px) {
   .announce-card { grid-template-columns: 1fr; }
   .announce-media { max-width: 300px; margin: 0 auto; }
+}
+
+/* Clip wrapper for the glyph parallax layer: the layer is translated
+   DOWN by scrollY*0.18 (app.js), and a transformed, document-height
+   element extends the page's scrollable overflow — which is where the
+   phantom empty space at the bottom of the page came from. The wrapper
+   clips that overflow so the parallax keeps working without growing
+   the document. */
+.bg-depth-glyphs-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: clip;
+  pointer-events: none;
+  z-index: 0;
 }
