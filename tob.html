@@ -157,6 +157,45 @@
 
     /* ── FILM SECTION ── */
 
+    /* ── FULL CUTS — the director's cuts of the IG collage films ── */
+    .cuts-intro {
+      max-width: 660px;
+      font-size: 1rem;
+      line-height: 1.75;
+      margin: 1.25rem 0 1.5rem;
+    }
+    .cuts-intro em { color: var(--muted); }
+    .cuts-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      align-items: flex-start;
+      margin-top: 2rem;
+    }
+    .cut-card { flex: 1 1 320px; max-width: 460px; }
+    .cut-card:first-child { transform: rotate(-1.5deg); }
+    .cut-card:last-child  { transform: rotate(1.8deg); margin-top: 2.5rem; }
+    .cut-label {
+      display: block;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.6rem;
+      color: var(--muted);
+    }
+    .cut-card video {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+      background: #000;
+      box-shadow: 0 16px 38px -14px rgba(0, 0, 0, 0.6);
+    }
+    .cut-note {
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+
     /* Rating disclaimer — big, centered, rotated */
     .rating-disclaimer {
       max-width: 680px; margin: 0 auto 3.5rem;
@@ -391,6 +430,46 @@
         </div>
       </div>
       <script async src="//www.instagram.com/embed.js"></script>
+    </div>
+
+    <!-- 🎞️ FULL CUTS -->
+    <div class="block">
+      <span class="zine-label" style="transform: rotate(1.5deg); display: inline-block;">🎞️ the full cuts</span>
+      <p class="cuts-intro">
+        a brief history of my carousels: i used to do one photo per slide
+        like everybody else. then my friend grace put me on the SCRL app —
+        collages, so 10–20 slides could hold <em>substantially</em> more
+        pictures. then instagram added music on the whole post, which was
+        great&hellip; unless a slide was a video, because the music and the
+        video's sound would fight. SCRL will fix that for you — for a
+        price. my solution: build the collages, drop them into imovie, and
+        score the whole thing myself. free.
+      </p>
+      <p class="cuts-intro">
+        first attempt (the august 14 post) i learned carousel videos cap at
+        60 seconds, so some audios got cut off mid-vibe — fixed by december
+        14. but somewhere in all that refusing-to-pay i realized i'd
+        accidentally made a thing i liked better than the posts: full-length
+        slideshow films i kept rewatching instead of the cut-up versions.
+        so here they are, uncut, starring <strong>TRENTON</strong> — the
+        star of <em>THIS</em> show — with every august audio intact.
+      </p>
+      <div class="cuts-wrap">
+        <div class="cut-card">
+          <span class="cut-label">august 14, 2026 · the first cut · dir. by imovie's default filename</span>
+          <video controls playsinline preload="metadata" poster="docs/media/ig-full-aug-2026-poster.jpg">
+            <source src="docs/media/ig-full-aug-2026.mp4" type="video/mp4" />
+          </video>
+          <p class="cut-note">the audios do NOT get cut off here. as intended.</p>
+        </div>
+        <div class="cut-card">
+          <span class="cut-label">december 14, 2026 · tour de trenton</span>
+          <video controls playsinline preload="metadata" poster="docs/media/ig-full-dec-2026-poster.jpg">
+            <source src="docs/media/ig-full-dec-2026.mp4" type="video/mp4" />
+          </video>
+          <p class="cut-note">the one that got the 60-second memo.</p>
+        </div>
+      </div>
     </div>
 
     <!-- 🍽️ FOOD -->
