@@ -2284,6 +2284,24 @@ body.game-open { overflow: hidden; }
   border-radius: 2px;
   background: #000;
 }
+/* Flipped hierarchy: the video already carries the NCAA imagery, so the
+   headline carries the news. Heading matches the section-head h2 scale
+   ("The short version."), prose runs a step larger than wall captions. */
+.announce-caption h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  margin: 0.55rem 0 1rem;
+}
+.announce-caption .research-eyebrow { font-size: 0.82rem; }
+.announce-caption p {
+  font-size: 1.14rem;
+  line-height: 1.6;
+  max-width: 54ch;
+}
+.announce-caption .research-cite { font-size: 0.85rem; }
 
 /* Clip wrapper for the glyph parallax layer: the layer is translated
    DOWN by scrollY*0.18 (app.js), and a transformed, document-height
