@@ -2270,3 +2270,57 @@ body.game-open { overflow: hidden; }
   .cursor-dot, .cursor-ring { display: none; }
   body { cursor: auto; }
 }
+
+/* ===== NCAA announcement (added Dec 2026) ===== */
+.announce { padding-top: 0; }
+.announce-card {
+  display: grid;
+  grid-template-columns: minmax(200px, 290px) 1fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+  background: var(--navy);
+  border-radius: var(--rad);
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  box-shadow: var(--shadow-card);
+}
+.announce-media video {
+  width: 100%;
+  display: block;
+  border-radius: var(--rad-sm);
+  box-shadow: 0 18px 40px -18px #00000090;
+  background: #000;
+}
+.announce-eyebrow {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.announce-body h2 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1.1;
+  margin: 0.5rem 0 1rem;
+  color: #fff;
+}
+.announce-body p {
+  color: #f0ead9;
+  line-height: 1.65;
+  margin: 0 0 1rem;
+  max-width: 56ch;
+}
+.announce-body strong { color: var(--gold); }
+.announce-links a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1.5px solid #fdb51566;
+  transition: border-color 0.2s ease;
+}
+.announce-links a:hover { border-color: var(--gold); }
+@media (max-width: 760px) {
+  .announce-card { grid-template-columns: 1fr; }
+  .announce-media { max-width: 300px; margin: 0 auto; }
+}
