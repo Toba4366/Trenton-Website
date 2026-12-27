@@ -2271,63 +2271,18 @@ body.game-open { overflow: hidden; }
   body { cursor: auto; }
 }
 
-/* ===== NCAA announcement (added Dec 2026) ===== */
+/* ===== NCAA announcement (added Dec 2026) =====
+   Reuses the poster-wall idiom: .research-piece grid, .research-frame
+   gold frame, .research-caption text on the plain background. Only the
+   video sizing and section spacing are announce-specific. */
 .announce { padding-top: clamp(2.5rem, 5vw, 4rem); padding-bottom: clamp(2rem, 4vw, 3rem); }
-.announce-grid {
-  display: grid;
-  grid-template-columns: minmax(210px, 300px) 1fr;
-  gap: clamp(1.75rem, 4.5vw, 3.5rem);
-  align-items: center;
-}
-/* The video borrows .diploma-frame-inner (gold gradient frame, tilt,
-   hover-straighten); this only sizes it and shapes the video inside. */
-.announce-video-frame { max-width: 300px; justify-self: center; }
+.announce-piece { align-items: center; }
+.announce-video-frame { width: clamp(260px, 34vw, 430px); }
 .announce-video-frame video {
   display: block;
   width: 100%;
   border-radius: 2px;
   background: #000;
-}
-.announce-card {
-  background: var(--navy);
-  border: 1.5px solid var(--ink);
-  border-radius: var(--rad);
-  padding: clamp(1.5rem, 4vw, 2.75rem);
-  position: relative;
-  box-shadow: 6px 6px 0 var(--ink);
-}
-.announce-eyebrow {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-.announce-body h2 {
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: clamp(1.7rem, 4vw, 2.5rem);
-  line-height: 1.1;
-  margin: 0.5rem 0 1rem;
-  color: #fff;
-}
-.announce-body p {
-  color: #f0ead9;
-  line-height: 1.65;
-  margin: 0 0 1rem;
-  max-width: 56ch;
-}
-.announce-body strong { color: var(--gold); }
-.announce-links a {
-  color: var(--gold);
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1.5px solid #fdb51566;
-  transition: border-color 0.2s ease;
-}
-.announce-links a:hover { border-color: var(--gold); }
-@media (max-width: 760px) {
-  .announce-grid { grid-template-columns: 1fr; }
 }
 
 /* Clip wrapper for the glyph parallax layer: the layer is translated
