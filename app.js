@@ -288,3 +288,31 @@
   }, { threshold: 0.45 });
   videos.forEach((v) => io.observe(v));
 })();
+
+// NCAA announcement video: autoplay when scrolled into view — attempted
+// WITH sound first. Browsers only allow audible autoplay after a user
+// gesture (or a high media-engagement score), so when the unmuted attempt
+// is rejected we fall back to muted autoplay; the native controls let the
+// visitor unmute. Pauses when scrolled out of view.
+(() => {
+  const v = document.querySelector(".announce-video-frame video");
+  if (!v || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const tryPlay = () => {
+    v.muted = false;
+    const p = v.play();
+    if (p && p.catch) p.catch(() => {
+      v.muted = true;
+      const q = v.play();
+      if (q && q.catch) q.catch(() => {});
+    });
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) tryPlay();
+      else v.pause();
+    });
+  }, { threshold: 0.45 });
+  io.observe(v);
+})();
